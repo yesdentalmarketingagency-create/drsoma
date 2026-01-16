@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Soma Plastic Surgery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e66a33',
+                        secondary: '#101828',
+                        'light-orange': '#fff5f0',
+                        'brand-gray': '#4b5563',
+                    },
+                    fontFamily: {
+                        sans: ['Urbanist', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(to right, rgba(255,255,255,1) 40%, rgba(255,255,255,0) 100%), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2080&auto=format&fit=crop');
+            background-size: cover;
+            background-position: right center;
+        }
+        .specialty-card { transition: transform 0.3s ease; }
+        .specialty-card:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="font-sans text-secondary bg-white overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+                    <img src="https://drsomaplasticsurgery.com/staging/images/dr_soma_pic.png" class="w-8 h-8 rounded-full object-cover" alt="Logo Icon">
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-tight leading-none">DR. SOMA</h1>
+                    <p class="text-[10px] tracking-widest text-brand-gray font-semibold">PLASTIC SURGERY</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex gap-10 text-sm font-semibold text-brand-gray">
+                <a href="#" class="hover:text-primary">About</a>
+                <a href="#" class="hover:text-primary">Services</a>
+                <a href="#" class="hover:text-primary">Reviews</a>
+                <a href="#" class="hover:text-primary">Contact</a>
+            </nav>
+            <button class="bg-primary text-white px-6 py-2.5 rounded-lg text-sm font-bold hover:bg-orange-600 transition shadow-lg shadow-primary/20">
+                Book Consultation
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 w-full grid md:grid-cols-2">
+            <div class="space-y-8">
+                <span class="inline-block bg-orange-100 text-primary text-[11px] font-bold tracking-[0.2em] px-4 py-1.5 rounded-full uppercase">
+                    Premier Plastic Surgery Clinic
+                </span>
+                <h2 class="text-7xl font-extrabold leading-[1.1]">
+                    Bring Out The <br>
+                    <span class="text-primary italic">Natural Beauty</span> <br>
+                    In You
+                </h2>
+                <p class="text-brand-gray text-lg max-w-lg leading-relaxed">
+                    Experience world-class cosmetic and reconstructive surgery with a focus on safety, artistry, and personalized care.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-y-4 text-sm font-semibold">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-green-500"></i> Honest & Ethical Guidance
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-green-500"></i> Board Certified Surgeon
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-green-500"></i> Safety First Protocols
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-circle-check text-green-500"></i> Natural Looking Results
+                    </div>
+                </div>
+
+                <div class="flex gap-4 pt-4">
+                    <button class="bg-primary text-white px-8 py-4 rounded-xl font-bold hover:bg-orange-600 transition shadow-xl shadow-primary/30">
+                        Book A Consultation
+                    </button>
+                    <button class="border-2 border-primary text-primary px-8 py-4 rounded-xl font-bold hover:bg-orange-50 transition">
+                        Explore Procedures
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-white py-20 border-b border-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center p-8 border-r border-gray-100 last:border-0">
+                    <div class="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-medal text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold">30+ Years Experience</h3>
+                    <p class="text-brand-gray text-sm mt-1">In Plastic Surgery</p>
+                </div>
+                <div class="text-center p-8 border-r border-gray-100 last:border-0">
+                    <div class="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-user-shield text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold">Board Certified</h3>
+                    <p class="text-brand-gray text-sm mt-1">Consultant Surgeon</p>
+                </div>
+                <div class="text-center p-8 border-r border-gray-100 last:border-0">
+                    <div class="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-users text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold">Thousands of</h3>
+                    <p class="text-brand-gray text-sm mt-1">Happy Patients</p>
+                </div>
+                <div class="text-center p-8">
+                    <div class="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-shield-heart text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold">Patient Safety</h3>
+                    <p class="text-brand-gray text-sm mt-1">Our Top Priority</p>
+                </div>
+            </div>
+
+            <div class="mt-24 text-center max-w-3xl mx-auto space-y-6">
+                <h2 class="text-4xl font-extrabold">Where Details Matter, And You Matter More</h2>
+                <p class="text-brand-gray text-lg leading-relaxed">
+                    Plastic surgery is a journey of self-discovery and enhancement. We are here to guide you with honesty, expertise, and a commitment to natural-looking results.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Grid -->
+    <section class="py-24 bg-gray-50/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 space-y-3">
+                <p class="text-primary text-[11px] font-bold tracking-widest uppercase">Procedures</p>
+                <h2 class="text-5xl font-extrabold">Our Specialties</h2>
+                <p class="text-brand-gray">Comprehensive aesthetic and reconstructive solutions tailored to your unique needs.</p>
+            </div>
+
+            <div class="grid grid-cols-12 gap-6 h-[700px]">
+                <!-- Item 1: Face -->
+                <div class="col-span-12 md:col-span-8 relative overflow-hidden rounded-3xl specialty-card group">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=2070&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Face">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-10">
+                        <h3 class="text-3xl font-bold text-white">Face & Rejuvenation</h3>
+                    </div>
+                </div>
+                <!-- Item 2: Breast -->
+                <div class="col-span-12 md:col-span-4 relative overflow-hidden rounded-3xl specialty-card group">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2080&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Breast">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex flex-col justify-end p-10">
+                        <h3 class="text-2xl font-bold text-white">Breast Procedures</h3>
+                        <p class="text-white/80 text-sm mt-2 mb-4">Augmentation, Lift, Reduction & Reconstruction.</p>
+                        <a href="#" class="text-primary font-bold text-sm uppercase tracking-widest flex items-center gap-2">View Options <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+                    </div>
+                </div>
+                <!-- Item 3: Body -->
+                <div class="col-span-12 md:col-span-4 relative overflow-hidden rounded-3xl specialty-card group">
+                    <img src="https://images.pexels.com/photos/7772654/pexels-photo-7772654.jpeg" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Body">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent flex items-end p-10">
+                        <h3 class="text-2xl font-bold text-white">Body Contouring</h3>
+                    </div>
+                </div>
+                <!-- Item 4: Reconstructive -->
+                <div class="col-span-12 md:col-span-4 relative overflow-hidden rounded-3xl specialty-card group">
+                    <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?q=80&w=2070&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Reconstructive">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent flex items-end p-10 text-center justify-center">
+                        <h3 class="text-2xl font-bold text-white">Reconstructive Surgery</h3>
+                    </div>
+                </div>
+                <!-- Item 5: Non-Surgical -->
+                <div class="col-span-12 md:col-span-4 relative overflow-hidden rounded-3xl specialty-card group">
+                    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?q=80&w=2070&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Non-Surgical">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent flex items-end p-10">
+                        <h3 class="text-2xl font-bold text-white">Non-Surgical Aesthetics</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surgeon Section -->
+    <section class="py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-20">
+                <div class="relative w-full md:w-1/2">
+                    <div class="absolute -top-10 -left-10 w-40 h-40 border-2 border-orange-100 rounded-full -z-10"></div>
+                    <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-orange-50 rounded-full -z-10"></div>
+                    <img src="https://drsomaplasticsurgery.com/staging/images/dr_ soma_pic.png" class="rounded-[40px] shadow-2xl w-full h-[600px] object-cover" alt="Dr. Soma">
+                </div>
+                <div class="w-full md:w-1/2 space-y-6">
+                    <p class="text-primary text-[11px] font-bold tracking-widest uppercase">Meet the Surgeon</p>
+                    <h2 class="text-5xl font-extrabold leading-tight">Dr. Somasundaram Sathappan</h2>
+                    <p class="text-xl font-bold text-brand-gray">Consultant Plastic, Reconstructive & Aesthetic Surgeon</p>
+                    <p class="text-brand-gray leading-relaxed text-lg">
+                        Dr. Soma is a Consultant Plastic and Reconstructive Surgeon and the Head of Soma Plastic Surgery (Clinical Aesthetics) Clinic in Subang Jaya, Malaysia.
+                    </p>
+                    <p class="text-brand-gray leading-relaxed text-lg">
+                        With over three decades of experience, he has helped thousands of patients through aesthetic and reconstructive procedures, always with one goal: safe care and natural-looking outcomes.
+                    </p>
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-center gap-3 font-semibold">
+                            <i class="fa-solid fa-circle-check text-green-500"></i> You are heard, not pushed
+                        </div>
+                        <div class="flex items-center gap-3 font-semibold">
+                            <i class="fa-solid fa-circle-check text-green-500"></i> Your safety is treated as the top priority
+                        </div>
+                        <div class="flex items-center gap-3 font-semibold">
+                            <i class="fa-solid fa-circle-check text-green-500"></i> Your results are planned to look like you, not like a trend
+                        </div>
+                    </div>
+                    <div class="flex gap-4 pt-6">
+                        <button class="bg-primary text-white px-8 py-4 rounded-xl font-bold">Read Full Profile</button>
+                        <button class="border border-primary text-primary px-8 py-4 rounded-xl font-bold">View Credentials</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Journey -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <p class="text-primary text-[11px] font-bold tracking-widest uppercase mb-4">Your Journey</p>
+                <h2 class="text-5xl font-extrabold mb-4">The Patient Experience</h2>
+                <p class="text-brand-gray text-lg">A seamless, supportive journey from your first call to your final reveal.</p>
+            </div>
+
+            <div class="relative">
+                <!-- Line background -->
+                <div class="absolute top-[40px] left-[10%] right-[10%] h-[2px] bg-gray-100 hidden md:block"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+                    <div class="relative group">
+                        <div class="w-20 h-20 bg-white border-2 border-primary rounded-full flex items-center justify-center mx-auto mb-8 relative z-10 shadow-lg">
+                            <span class="text-2xl font-black">01</span>
+                        </div>
+                        <h4 class="text-xl font-extrabold mb-3">Consultation</h4>
+                        <p class="text-brand-gray text-sm px-4">We listen to your goals and assess your needs in a private, comfortable setting.</p>
+                    </div>
+                    <div class="relative group">
+                        <div class="w-20 h-20 bg-white border-2 border-gray-100 rounded-full flex items-center justify-center mx-auto mb-8 relative z-10 shadow-sm">
+                            <span class="text-2xl font-black">02</span>
+                        </div>
+                        <h4 class="text-xl font-extrabold mb-3">Personal Plan</h4>
+                        <p class="text-brand-gray text-sm px-4">Dr. Soma creates a bespoke surgical plan tailored specifically to your anatomy.</p>
+                    </div>
+                    <div class="relative group">
+                        <div class="w-20 h-20 bg-white border-2 border-gray-100 rounded-full flex items-center justify-center mx-auto mb-8 relative z-10 shadow-sm">
+                            <span class="text-2xl font-black">03</span>
+                        </div>
+                        <h4 class="text-xl font-extrabold mb-3">Procedure</h4>
+                        <p class="text-brand-gray text-sm px-4">Your surgery is performed with the highest safety standards and care.</p>
+                    </div>
+                    <div class="relative group">
+                        <div class="w-20 h-20 bg-white border-2 border-gray-100 rounded-full flex items-center justify-center mx-auto mb-8 relative z-10 shadow-sm">
+                            <span class="text-2xl font-black">04</span>
+                        </div>
+                        <h4 class="text-xl font-extrabold mb-3">Aftercare</h4>
+                        <p class="text-brand-gray text-sm px-4">We support your recovery journey with regular follow-ups and guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-primary text-[11px] font-bold tracking-widest uppercase mb-2">Reviews</p>
+                <h2 class="text-5xl font-extrabold mb-4">Patient Stories</h2>
+                <p class="text-brand-gray">Read what our happy patients have to say about their experience with us.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-10 rounded-[30px] shadow-sm border border-gray-100">
+                    <div class="flex gap-1 text-primary mb-6">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-brand-gray text-lg italic mb-8 leading-relaxed">
+                        "Dr. Soma is incredibly professional and kind. He took the time to explain everything and the results are exactly what I wanted. Highly recommended!"
+                    </p>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-xl">Sarah Andrews</span>
+                        <span class="text-[10px] tracking-widest text-primary uppercase font-bold mt-1">Breast Augmentation Patient</span>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-10 rounded-[30px] shadow-sm border border-gray-100">
+                    <div class="flex gap-1 text-primary mb-6">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-brand-gray text-lg italic mb-8 leading-relaxed">
+                        "The best decision I ever made. The team was supportive throughout the entire process, and my recovery was faster than expected. Thank you Dr. Soma!"
+                    </p>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-xl">Michelle Tan</span>
+                        <span class="text-[10px] tracking-widest text-primary uppercase font-bold mt-1">Rhinoplasty Patient</span>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-10 rounded-[30px] shadow-sm border border-gray-100">
+                    <div class="flex gap-1 text-primary mb-6">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-brand-gray text-lg italic mb-8 leading-relaxed">
+                        "I look 10 years younger but still like myself. Dr. Soma's work is truly artistic. The staff are also wonderful and made me feel very safe."
+                    </p>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-xl">Jessica Lee</span>
+                        <span class="text-[10px] tracking-widest text-primary uppercase font-bold mt-1">Facelift Patient</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-white rounded-[40px] shadow-2xl shadow-gray-200 border border-gray-100 p-16 flex flex-col md:flex-row gap-20">
+                <div class="md:w-1/3 space-y-6">
+                    <p class="text-primary text-[11px] font-bold tracking-widest uppercase">Common Questions</p>
+                    <h2 class="text-5xl font-extrabold">Need Answers?</h2>
+                    <p class="text-brand-gray leading-relaxed">Can't find what you're looking for? Get in touch with our friendly team.</p>
+                    <div class="flex gap-3">
+                        <button class="bg-primary text-white px-6 py-3 rounded-xl font-bold text-sm">Contact Us</button>
+                        <button class="bg-green-500 text-white px-6 py-3 rounded-xl font-bold text-sm flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Now
+                        </button>
+                    </div>
+                </div>
+                <div class="md:w-2/3 divide-y divide-gray-100">
+                    <div class="py-5 flex justify-between items-center group cursor-pointer">
+                        <span class="font-bold text-lg group-hover:text-primary transition">Do you offer WhatsApp support?</span>
+                        <i class="fa-solid fa-plus text-gray-300"></i>
+                    </div>
+                    <div class="py-5 flex justify-between items-center group cursor-pointer">
+                        <span class="font-bold text-lg group-hover:text-primary transition">Where is the clinic located?</span>
+                        <i class="fa-solid fa-plus text-gray-300"></i>
+                    </div>
+                    <div class="py-5 flex justify-between items-center group cursor-pointer">
+                        <span class="font-bold text-lg group-hover:text-primary transition">Is parking available at the clinic?</span>
+                        <i class="fa-solid fa-plus text-gray-300"></i>
+                    </div>
+                    <div class="py-5 flex justify-between items-center group cursor-pointer">
+                        <span class="font-bold text-lg group-hover:text-primary transition">Do I need a referral to book an appointment?</span>
+                        <i class="fa-solid fa-plus text-gray-300"></i>
+                    </div>
+                    <div class="py-5 flex justify-between items-center group cursor-pointer">
+                        <span class="font-bold text-lg group-hover:text-primary transition">Do you accept walk-in visits?</span>
+                        <i class="fa-solid fa-plus text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-16 mb-20">
+            <div class="space-y-8">
+                <div>
+                    <h1 class="text-2xl font-black tracking-tight">DR. SOMA</h1>
+                    <p class="text-[10px] tracking-[0.3em] text-gray-400 font-bold">PLASTIC SURGERY</p>
+                </div>
+                <p class="text-gray-400 leading-relaxed text-sm">Professional Plastic Surgery & Aesthetic Medicine tailored to your needs.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-primary transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-primary transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-primary transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="space-y-6">
+                <h4 class="font-bold text-lg">Quick Links</h4>
+                <nav class="flex flex-col gap-4 text-gray-400 text-sm">
+                    <a href="#" class="hover:text-primary">About Dr. Soma</a>
+                    <a href="#" class="hover:text-primary">Our Services</a>
+                    <a href="#" class="hover:text-primary">Success Stories</a>
+                    <a href="#" class="hover:text-primary">Patient Resources</a>
+                </nav>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="font-bold text-lg">Contact</h4>
+                <div class="space-y-6 text-gray-400 text-sm">
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-location-dot text-primary text-lg mt-1"></i>
+                        <p>Klinik Plastic Surgery Soma 45B, 2nd Floor, Jalan SS15/5A, 47500, Subang Jaya, Selangor, Malaysia</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-phone text-primary"></i>
+                        <p>603 5887 4422</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-envelope text-primary"></i>
+                        <p>enquiry.drsoma@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="font-bold text-lg">Clinic Hours</h4>
+                <div class="space-y-3 text-sm text-gray-400">
+                    <div class="flex justify-between">
+                        <span>Mon - Fri</span>
+                        <span>9:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Saturday</span>
+                        <span>9:00 AM - 1:00 PM</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Sunday</span>
+                        <span class="text-primary font-bold">Closed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 pt-12 border-t border-gray-800 text-center text-xs text-gray-500 font-medium">
+            © 2024 SJ Clinical Aesthetics Sdn Bhd 200401017853 (656356-A). All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
